@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560">
+  <!-- Abstract photo placeholder; replace this file with your portrait. -->
+  <rect width="480" height="560" fill="#fff"/>
+  <g fill="none" stroke="#767676" stroke-width="1">
+    <path d="M32 80V32h48M400 32h48v48M448 480v48h-48M80 528H32v-48"/>
+    <circle cx="240" cy="258" r="158"/>
+    <path d="M56 258h368M240 74v368" stroke-dasharray="4 8"/>
+  </g>
+  <g fill="#fff" stroke="#000" stroke-width="2">
+    <circle cx="240" cy="222" r="68"/>
+    <path d="M104 424c0-82 61-132 136-132s136 50 136 132z"/>
+  </g>
+  <circle cx="240" cy="222" r="7" fill="#000"/>
+</svg>
